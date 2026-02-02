@@ -69,6 +69,16 @@ Mở file `appsettings.json` và thay connection string cho phù hợp:
 }
 ```
 
+Cài đặt Cors:
+
+```json
+"Cors": {
+      "AngularApp": ["http://localhost:4200"]
+   }
+```
+
+Cập đường của ứng dụng font-end
+
 ## Chạy migration cập nhật database
 
 ### 1. Chạy migration cập nhật database
