@@ -1,11 +1,11 @@
 # Hướng dẫn chạy project TaskManagement (.NET + PostgreSQL)
 
-1. ❌ **Chưa có PostgreSQL** → dùng **Docker Compose** để tạo database
-2. ✅ **Đã có PostgreSQL** → cấu hình lại **connection string** trong `appsettings.json`
+1. **Chưa có PostgreSQL** → dùng **Docker Compose** để tạo database
+2. **Đã có PostgreSQL** → cấu hình lại **connection string** trong `appsettings.json`
 
 ---
 
-## 🧩 Yêu cầu môi trường
+## Yêu cầu môi trường
 
 * .NET SDK **8.0**
 * Docker & Docker Compose (nếu chưa có DB)
@@ -110,4 +110,4 @@ Sau khi chạy thành công, API sẽ có dạng:
 
 * [http://localhost:5045](http://localhost:5000/)
 
-(Port có thể khác tuỳ cấu hình)
+(Port có thể khác tuỳ cấu hình tại lauchSetting.json)
