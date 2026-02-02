@@ -1,0 +1,24 @@
+name: Database
+services:
+  knote.postgres:
+    image: postgres:15
+    container_name: DB.Postgres
+    environment:
+      POSTGRES_USER: [user name]
+      POSTGRES_PASSWORD: [password]
+      POSTGRES_DB: [database name]
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: always
+    networks:
+      - taskproject
+
+volumes:
+  postgres-data:
+
+networks:
+  taskproject:
+    driver: bridge
+    external: true
