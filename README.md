@@ -37,18 +37,6 @@ docker ps
 
 ---
 
-### Cấu hình `appsettings.json`
-
-Cấu hình chuỗi kết nối:
-
-```json
-"ConnectionStrings": {
-  "Database": "Host=localhost;Port=5432;Database=TaskManagement;Username=[your user name];Password=[your password]"
-}
-```
-
----
-
 ## Trường hợp 2: ĐÃ có PostgreSQL sẵn
 
 ### 1. Tạo database
